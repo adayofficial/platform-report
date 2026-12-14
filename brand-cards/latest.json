@@ -1,113 +1,142 @@
 {
- "week": "2026-12-w3",
+ "week": "2026-12-w3-2",
  "title": "어데이의 12월 3주차 브랜드 소식 전달드려요 ✨",
  "lines": [
-  "요즘 크리에이터 협업에 공들이는 브랜드 4곳이에요",
-  "📅 최근 한 달(11/16~12/12) 올라온 협업 영상 기준"
+  "요즘 크리에이터 협업에 공들이는 브랜드 5곳이에요 👀",
+  "👇 댓글에서 브랜드별 협업 영상 확인해 보세요"
  ],
  "brands": [
   {
-   "name": "직방",
-   "emoji": "🏠",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/zigbang.jpg",
-   "alt": "직방 협업 크리에이터 영상 썸네일",
+   "emoji": "🛏",
+   "name": "노르딕슬립",
+   "desc": "사계절 내내 덮는 이불·침구 브랜드",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/1_nordicsleep.jpg",
+   "alt": "노르딕슬립 협업 영상 4개",
    "reels": [
     {
-     "handle": "ha_rin_baby",
-     "url": "https://www.instagram.com/reel/Dg4JyjLqtIo/"
+     "url": "https://www.instagram.com/reel/Dg6cbdQi_ec/",
+     "handle": "loveee.yoo"
     },
     {
-     "handle": "sso__ne",
-     "url": "https://www.instagram.com/reel/DgwzTzpTb8p/"
+     "url": "https://www.instagram.com/reel/Dg6Oj1Wz0TO/",
+     "handle": "dada.home.1030"
     },
     {
-     "handle": "lifeitem_st",
-     "url": "https://www.instagram.com/reel/DguVbTphnmM/"
+     "url": "https://www.instagram.com/reel/Dg6XSuAv8dv/",
+     "handle": "choiyeun"
     },
     {
-     "handle": "hoon.dink",
-     "url": "https://www.instagram.com/reel/Df-qcnET65n/"
+     "url": "https://www.instagram.com/reel/Dg6QMiWTWs1/",
+     "handle": "s.gu.s"
     }
    ],
    "ig": {
-    "handle": "zigbang",
-    "url": "https://www.instagram.com/zigbang/"
+    "handle": "nordicsleep_korea",
+    "url": "https://www.instagram.com/nordicsleep_korea/"
    }
   },
   {
-   "name": "크라시앙",
-   "emoji": "👙",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/crasiang.jpg",
-   "alt": "크라시앙 협업 크리에이터 영상 썸네일",
+   "emoji": "🌿",
+   "name": "헤트라스",
+   "desc": "치약·고체탈취제까지 만드는 향기 브랜드",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/2_hetras.jpg",
+   "alt": "헤트라스 협업 영상 4개",
    "reels": [
     {
-     "handle": "eon_0.3",
-     "url": "https://www.instagram.com/reel/DgxDOHZMMoh/"
+     "url": "https://www.instagram.com/reel/Dg6ewWBvBZr/",
+     "handle": "tonggeul.palette"
     },
     {
-     "handle": "wxxoomia",
-     "url": "https://www.instagram.com/reel/DgweptVBN3n/"
+     "url": "https://www.instagram.com/reel/DgzXqgqvlX_/",
+     "handle": "minibomb_picks"
     },
     {
-     "handle": "heevelymyj",
-     "url": "https://www.instagram.com/reel/DgPNVwXiGPj/"
+     "url": "https://www.instagram.com/reel/Dg6bstFTeJQ/",
+     "handle": "duhouse__"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dg6VGuoz_jn/",
+     "handle": "oniii_home"
+    }
+   ],
+   "ig": {
+    "handle": "hetras.official",
+    "url": "https://www.instagram.com/hetras.official/"
+   }
+  },
+  {
+   "emoji": "✨",
+   "name": "뷰앤디",
+   "desc": "집에서 쓰는 홈케어 뷰티 디바이스 브랜드",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/3_beaund.jpg",
+   "alt": "뷰앤디 협업 영상 3개",
+   "reels": [
+    {
+     "url": "https://www.instagram.com/reel/DgycMSwuW9u/",
+     "handle": "mymysongg"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgTrxnNyf29/",
+     "handle": "sun_jin_1227"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgTtOzKycVa/",
+     "handle": "yunblanc_59"
+    }
+   ],
+   "ig": {
+    "handle": "beaund_korea",
+    "url": "https://www.instagram.com/beaund_korea/"
+   }
+  },
+  {
+   "emoji": "🧴",
+   "name": "넘버즈인",
+   "desc": "번호로 고르는 스킨케어 브랜드",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/4_numbuzin.jpg",
+   "alt": "넘버즈인 협업 영상 3개",
+   "reels": [
+    {
+     "url": "https://www.instagram.com/reel/Dg4Tx5ePWYi/",
+     "handle": "mulie__beauty"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dg4S0e1NYub/",
+     "handle": "loveeminns"
+    },
+    {
+     "url": "https://www.instagram.com/reel/Dg33StIhv3K/",
+     "handle": "bgs_coduck"
+    }
+   ],
+   "ig": {
+    "handle": "numbuzin_official",
+    "url": "https://www.instagram.com/numbuzin_official/"
+   }
+  },
+  {
+   "emoji": "👙",
+   "name": "크라시앙",
+   "desc": "편하고 예쁜 데일리 언더웨어 브랜드",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/5_crassiang.jpg",
+   "alt": "크라시앙 협업 영상 3개",
+   "reels": [
+    {
+     "url": "https://www.instagram.com/reel/DgweptVBN3n/",
+     "handle": "wxxoomia"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgUe8HOqS0z/",
+     "handle": "haejuuu_"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgZWVMjpIIZ/",
+     "handle": "chochocob._.ee"
     }
    ],
    "ig": {
     "handle": "crassiang",
     "url": "https://www.instagram.com/crassiang/"
-   }
-  },
-  {
-   "name": "니썸",
-   "emoji": "🧥",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/needsome.jpg",
-   "alt": "니썸 협업 크리에이터 영상 썸네일",
-   "reels": [
-    {
-     "handle": "hyuni.ootd",
-     "url": "https://www.instagram.com/reel/DgXtGZszk2U/"
-    },
-    {
-     "handle": "starh_yel",
-     "url": "https://www.instagram.com/reel/Df1sxiBPzKc/"
-    },
-    {
-     "handle": "daily__inn",
-     "url": "https://www.instagram.com/reel/Df0hax8TUD9/"
-    }
-   ],
-   "ig": {
-    "handle": "needsome_official",
-    "url": "https://www.instagram.com/needsome_official/"
-   }
-  },
-  {
-   "name": "투에이엔",
-   "emoji": "💄",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/2an.jpg",
-   "alt": "투에이엔 협업 크리에이터 영상 썸네일",
-   "reels": [
-    {
-     "handle": "yoonble_",
-     "url": "https://www.instagram.com/reel/DgenzRkxUxo/"
-    },
-    {
-     "handle": "a_hzosmo",
-     "url": "https://www.instagram.com/reel/DgcIRfsTQrw/"
-    },
-    {
-     "handle": "callme.moa",
-     "url": "https://www.instagram.com/reel/DgR-W1Qzu6b/"
-    },
-    {
-     "handle": "_1nfanta_",
-     "url": "https://www.instagram.com/reel/DgSPfVhslz9/"
-    }
-   ],
-   "ig": {
-    "handle": "2an_official",
-    "url": "https://www.instagram.com/2an_official/"
    }
   }
  ]
