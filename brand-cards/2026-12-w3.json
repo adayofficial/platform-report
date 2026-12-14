@@ -1,0 +1,114 @@
+{
+ "week": "2026-12-w3",
+ "title": "어데이의 12월 3주차 브랜드 소식 전달드려요 ✨",
+ "lines": [
+  "요즘 크리에이터 협업에 공들이는 브랜드 4곳이에요",
+  "📅 최근 한 달(11/16~12/12) 올라온 협업 영상 기준"
+ ],
+ "brands": [
+  {
+   "name": "직방",
+   "emoji": "🏠",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/zigbang.jpg",
+   "alt": "직방 협업 크리에이터 영상 썸네일",
+   "reels": [
+    {
+     "handle": "ha_rin_baby",
+     "url": "https://www.instagram.com/reel/Dg4JyjLqtIo/"
+    },
+    {
+     "handle": "sso__ne",
+     "url": "https://www.instagram.com/reel/DgwzTzpTb8p/"
+    },
+    {
+     "handle": "lifeitem_st",
+     "url": "https://www.instagram.com/reel/DguVbTphnmM/"
+    },
+    {
+     "handle": "hoon.dink",
+     "url": "https://www.instagram.com/reel/Df-qcnET65n/"
+    }
+   ],
+   "ig": {
+    "handle": "zigbang",
+    "url": "https://www.instagram.com/zigbang/"
+   }
+  },
+  {
+   "name": "크라시앙",
+   "emoji": "👙",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/crasiang.jpg",
+   "alt": "크라시앙 협업 크리에이터 영상 썸네일",
+   "reels": [
+    {
+     "handle": "eon_0.3",
+     "url": "https://www.instagram.com/reel/DgxDOHZMMoh/"
+    },
+    {
+     "handle": "wxxoomia",
+     "url": "https://www.instagram.com/reel/DgweptVBN3n/"
+    },
+    {
+     "handle": "heevelymyj",
+     "url": "https://www.instagram.com/reel/DgPNVwXiGPj/"
+    }
+   ],
+   "ig": {
+    "handle": "crassiang",
+    "url": "https://www.instagram.com/crassiang/"
+   }
+  },
+  {
+   "name": "니썸",
+   "emoji": "🧥",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/needsome.jpg",
+   "alt": "니썸 협업 크리에이터 영상 썸네일",
+   "reels": [
+    {
+     "handle": "hyuni.ootd",
+     "url": "https://www.instagram.com/reel/DgXtGZszk2U/"
+    },
+    {
+     "handle": "starh_yel",
+     "url": "https://www.instagram.com/reel/Df1sxiBPzKc/"
+    },
+    {
+     "handle": "daily__inn",
+     "url": "https://www.instagram.com/reel/Df0hax8TUD9/"
+    }
+   ],
+   "ig": {
+    "handle": "needsome_official",
+    "url": "https://www.instagram.com/needsome_official/"
+   }
+  },
+  {
+   "name": "투에이엔",
+   "emoji": "💄",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/2an.jpg",
+   "alt": "투에이엔 협업 크리에이터 영상 썸네일",
+   "reels": [
+    {
+     "handle": "yoonble_",
+     "url": "https://www.instagram.com/reel/DgenzRkxUxo/"
+    },
+    {
+     "handle": "a_hzosmo",
+     "url": "https://www.instagram.com/reel/DgcIRfsTQrw/"
+    },
+    {
+     "handle": "callme.moa",
+     "url": "https://www.instagram.com/reel/DgR-W1Qzu6b/"
+    },
+    {
+     "handle": "_1nfanta_",
+     "url": "https://www.instagram.com/reel/DgSPfVhslz9/"
+    }
+   ],
+   "ig": {
+    "handle": "2an_official",
+    "url": "https://www.instagram.com/2an_official/"
+   }
+  }
+ ]
+}
