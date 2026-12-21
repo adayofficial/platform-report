@@ -1,6 +1,6 @@
 {
- "week": "2026-12-w3-2",
- "title": "어데이의 12월 3주차 브랜드 소식 전달드려요 ✨",
+ "week": "2026-12-w4",
+ "title": "어데이의 12월 4주차 브랜드 소식 전달드려요 ✨",
  "lines": [
   "요즘 크리에이터 협업에 공들이는 브랜드 5곳이에요 👀",
   "👇 댓글에서 브랜드별 협업 영상 확인해 보세요"
@@ -10,24 +10,24 @@
    "emoji": "🛏",
    "name": "노르딕슬립",
    "desc": "사계절 내내 덮는 이불·침구 브랜드",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/1_nordicsleep.jpg",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w4/1_nordicsleep.jpg",
    "alt": "노르딕슬립 협업 영상 4개",
    "reels": [
     {
-     "url": "https://www.instagram.com/reel/Dg6cbdQi_ec/",
-     "handle": "loveee.yoo"
+     "url": "https://www.instagram.com/reel/DhLK26DNy4k/",
+     "handle": "kimuou.zip"
     },
     {
-     "url": "https://www.instagram.com/reel/Dg6Oj1Wz0TO/",
-     "handle": "dada.home.1030"
+     "url": "https://www.instagram.com/reel/DhK45cIT9U6/",
+     "handle": "jjulgi.log"
     },
     {
-     "url": "https://www.instagram.com/reel/Dg6XSuAv8dv/",
-     "handle": "choiyeun"
+     "url": "https://www.instagram.com/reel/DhKjCXzv2Rm/",
+     "handle": "uzipp_"
     },
     {
-     "url": "https://www.instagram.com/reel/Dg6QMiWTWs1/",
-     "handle": "s.gu.s"
+     "url": "https://www.instagram.com/reel/DhKvsi-JIRY/",
+     "handle": "moumzip.home"
     }
    ],
    "ig": {
@@ -36,27 +36,56 @@
    }
   },
   {
+   "emoji": "🧴",
+   "name": "넘버즈인",
+   "desc": "번호로 고르는 스킨케어 브랜드",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w4/2_numbuzin.jpg",
+   "alt": "넘버즈인 협업 영상 4개",
+   "reels": [
+    {
+     "url": "https://www.instagram.com/reel/DhLL8bIzcjB/",
+     "handle": "coji.zip"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhLKM3Vyodj/",
+     "handle": "bom_cos"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhLJKk3A70T/",
+     "handle": "1oveuvuu"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhLHIXRTmxM/",
+     "handle": "seocongii_zip"
+    }
+   ],
+   "ig": {
+    "handle": "numbuzin_official",
+    "url": "https://www.instagram.com/numbuzin_official/"
+   }
+  },
+  {
    "emoji": "🌿",
    "name": "헤트라스",
    "desc": "치약·고체탈취제까지 만드는 향기 브랜드",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/2_hetras.jpg",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w4/3_hetras.jpg",
    "alt": "헤트라스 협업 영상 4개",
    "reels": [
     {
-     "url": "https://www.instagram.com/reel/Dg6ewWBvBZr/",
-     "handle": "tonggeul.palette"
+     "url": "https://www.instagram.com/reel/DhFT-gpTCp3/",
+     "handle": "yena_12.23"
     },
     {
-     "url": "https://www.instagram.com/reel/DgzXqgqvlX_/",
-     "handle": "minibomb_picks"
+     "url": "https://www.instagram.com/reel/DhIP4N2sPJp/",
+     "handle": "chuneh_room"
     },
     {
-     "url": "https://www.instagram.com/reel/Dg6bstFTeJQ/",
-     "handle": "duhouse__"
+     "url": "https://www.instagram.com/reel/DhIAoBYti-O/",
+     "handle": "k.bu2ty_testlog"
     },
     {
-     "url": "https://www.instagram.com/reel/Dg6VGuoz_jn/",
-     "handle": "oniii_home"
+     "url": "https://www.instagram.com/reel/DhHe6JnziuO/",
+     "handle": "wijuuhaus"
     }
    ],
    "ig": {
@@ -68,20 +97,24 @@
    "emoji": "✨",
    "name": "뷰앤디",
    "desc": "집에서 쓰는 홈케어 뷰티 디바이스 브랜드",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/3_beaund.jpg",
-   "alt": "뷰앤디 협업 영상 3개",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w4/4_beaund.jpg",
+   "alt": "뷰앤디 협업 영상 4개",
    "reels": [
     {
-     "url": "https://www.instagram.com/reel/DgycMSwuW9u/",
-     "handle": "mymysongg"
+     "url": "https://www.instagram.com/reel/DhK4Hfwy9Fg/",
+     "handle": "me._.bbangsang"
     },
     {
-     "url": "https://www.instagram.com/reel/DgTrxnNyf29/",
-     "handle": "sun_jin_1227"
+     "url": "https://www.instagram.com/reel/DhFya_VqnhD/",
+     "handle": "aubeyeon"
     },
     {
-     "url": "https://www.instagram.com/reel/DgTtOzKycVa/",
-     "handle": "yunblanc_59"
+     "url": "https://www.instagram.com/reel/DhFN0h2NdMv/",
+     "handle": "hye._.z1"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DhCzJyMRLFm/",
+     "handle": "salvationupf"
     }
    ],
    "ig": {
@@ -90,53 +123,28 @@
    }
   },
   {
-   "emoji": "🧴",
-   "name": "넘버즈인",
-   "desc": "번호로 고르는 스킨케어 브랜드",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/4_numbuzin.jpg",
-   "alt": "넘버즈인 협업 영상 3개",
+   "emoji": "🏠",
+   "name": "오늘의집",
+   "desc": "발견부터 쇼핑, 시공까지 하는 라이프스타일 앱",
+   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w4/5_todayhouse.jpg",
+   "alt": "오늘의집 협업 영상 3개",
    "reels": [
     {
-     "url": "https://www.instagram.com/reel/Dg4Tx5ePWYi/",
-     "handle": "mulie__beauty"
+     "url": "https://www.instagram.com/reel/DhKpZ44mLh9/",
+     "handle": "brilleve"
     },
     {
-     "url": "https://www.instagram.com/reel/Dg4S0e1NYub/",
-     "handle": "loveeminns"
+     "url": "https://www.instagram.com/reel/DhJq1gZJwv6/",
+     "handle": "lucky_joy_happy"
     },
     {
-     "url": "https://www.instagram.com/reel/Dg33StIhv3K/",
-     "handle": "bgs_coduck"
+     "url": "https://www.instagram.com/reel/DhDP8iEzTMB/",
+     "handle": "woojinyworld"
     }
    ],
    "ig": {
-    "handle": "numbuzin_official",
-    "url": "https://www.instagram.com/numbuzin_official/"
-   }
-  },
-  {
-   "emoji": "👙",
-   "name": "크라시앙",
-   "desc": "편하고 예쁜 데일리 언더웨어 브랜드",
-   "image": "https://adayofficial.github.io/platform-report/brand-cards/2026-12-w3/5_crassiang.jpg",
-   "alt": "크라시앙 협업 영상 3개",
-   "reels": [
-    {
-     "url": "https://www.instagram.com/reel/DgweptVBN3n/",
-     "handle": "wxxoomia"
-    },
-    {
-     "url": "https://www.instagram.com/reel/DgUe8HOqS0z/",
-     "handle": "haejuuu_"
-    },
-    {
-     "url": "https://www.instagram.com/reel/DgZWVMjpIIZ/",
-     "handle": "chochocob._.ee"
-    }
-   ],
-   "ig": {
-    "handle": "crassiang",
-    "url": "https://www.instagram.com/crassiang/"
+    "handle": "todayhouse",
+    "url": "https://www.instagram.com/todayhouse/"
    }
   }
  ]

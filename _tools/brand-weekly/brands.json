@@ -99,7 +99,12 @@
  },
  {
   "handle": "todayhouse",
-  "brand": "오늘의집"
+  "brand": "오늘의집",
+  "emoji": "🏠",
+  "name": "오늘의집",
+  "pill": "라이프스타일 앱",
+  "desc": "발견부터 쇼핑, 시공까지 하는 라이프스타일 앱",
+  "file": "todayhouse"
  },
  {
   "handle": "romandyou",
