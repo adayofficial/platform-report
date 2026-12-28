@@ -60,7 +60,12 @@
  },
  {
   "handle": "unove.kr",
-  "brand": "어노브"
+  "brand": "어노브",
+  "emoji": "💇",
+  "name": "어노브",
+  "pill": "헤어케어",
+  "desc": "5년 연속 헤어케어 1위를 내건 브랜드",
+  "file": "unove"
  },
  {
   "handle": "zigbang",
@@ -93,11 +98,21 @@
  },
  {
   "handle": "round.lab",
-  "brand": "라운드랩"
+  "brand": "라운드랩",
+  "emoji": "🌊",
+  "name": "라운드랩",
+  "pill": "순한 스킨케어",
+  "desc": "바다·바람·산이 만나는 곳에서 온 순한 스킨케어",
+  "file": "roundlab"
  },
  {
   "handle": "torriden_official",
-  "brand": "토리든"
+  "brand": "토리든",
+  "emoji": "💙",
+  "name": "토리든",
+  "pill": "스킨케어",
+  "desc": "다이브인 세럼으로 알려진 스킨케어 브랜드",
+  "file": "torriden"
  },
  {
   "handle": "pureda_korea",
@@ -122,7 +137,12 @@
  },
  {
   "handle": "jsmbeauty_",
-  "brand": "정샘물"
+  "brand": "정샘물",
+  "emoji": "🤍",
+  "name": "정샘물",
+  "pill": "메이크업",
+  "desc": "아티스트 정샘물의 이름을 건 메이크업 브랜드",
+  "file": "jsm"
  },
  {
   "handle": "33m2.co.kr",
@@ -152,7 +172,12 @@
  },
  {
   "handle": "clio_official",
-  "brand": "클리오"
+  "brand": "클리오",
+  "emoji": "💄",
+  "name": "클리오",
+  "pill": "색조",
+  "desc": "1993년 시작한 한국 첫 색조 브랜드",
+  "file": "clio"
  },
  {
   "handle": "medicube_korea",
